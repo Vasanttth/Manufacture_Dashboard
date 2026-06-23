@@ -1,0 +1,32 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Inter,Segoe UI,Roboto,sans-serif;
+    background:#f5f7fb;
+    color:#111827;
+}
+
+#root{
+    min-height:100vh;
+}
+
+.App{
+    min-height:100vh;
+}
+
+button{
+    font-family:inherit;
+}
+
+input{
+    font-family:inherit;
+}
+
+table{
+    border-collapse:collapse;
+}
